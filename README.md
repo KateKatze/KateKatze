@@ -1,7 +1,9 @@
-Hey there 👋
+# Hey there 👋
 
-🌱 Here are some homeworks, code reviews and personal projects
+I'm a Software Engineer with a medical background and years of professional IT experience.
 
-Currently exploring ML in a context of digital medicine.
+I'm particularly interested in the intersection of software engineering, quality assurance and healthcare technology.
 
-P.S.: All media (pics, videos) used only for private and studying purposes and will be excluded from the projects by request
+### 🔒 Repository visibility
+
+Some academic and professional projects are not publicly available due to copyright or confidentiality restrictions.
